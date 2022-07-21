@@ -1,0 +1,218 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: Storysel\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2022-03-24 13:04+0000\n"
+"PO-Revision-Date: 2022-03-25 10:48+0000\n"
+"Last-Translator: \n"
+"Language-Team: Türkçe\n"
+"Language: tr_TR\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: Loco https://localise.biz/\n"
+"X-Loco-Version: 2.6.1; wp-5.9.2\n"
+"X-Domain: storysel"
+
+#: inc/classes/Custom_Post_Types.php:12 inc/classes/Custom_Post_Types.php:68
+#: inc/classes/Custom_Post_Types.php:147 inc/classes/Custom_Post_Types.php:226
+#: inc/classes/Custom_Post_Types.php:305
+msgid "Add New"
+msgstr "Yeni Ekle"
+
+#: inc/classes/Custom_Post_Types.php:69 inc/classes/Custom_Post_Types.php:71
+msgid "Add New Author"
+msgstr "Yeni Yazar Ekle"
+
+#: inc/classes/Custom_Post_Types.php:148 inc/classes/Custom_Post_Types.php:150
+msgid "Add New Narrator"
+msgstr "Yeni Seslendirme Ekle"
+
+#: inc/classes/Custom_Post_Types.php:306 inc/classes/Custom_Post_Types.php:308
+msgid "Add New Publisher"
+msgstr "Yeni Yayıncı Ekle"
+
+#: inc/classes/Custom_Post_Types.php:13 inc/classes/Custom_Post_Types.php:15
+msgid "Add New Story"
+msgstr "Yeni Hikâye Ekle"
+
+#: inc/classes/Custom_Post_Types.php:227 inc/classes/Custom_Post_Types.php:229
+msgid "Add New Translator"
+msgstr "Yeni Çevirmen Ekle"
+
+#: inc/classes/Custom_Post_Types.php:67
+msgid "All Authors"
+msgstr "TümYazar"
+
+#: inc/classes/Custom_Post_Types.php:146
+msgid "All Narrators"
+msgstr "Tüm Çevirmenler"
+
+#: inc/classes/Custom_Post_Types.php:304
+msgid "All Publishers"
+msgstr "Tüm Yayıncılar"
+
+#: inc/classes/Custom_Post_Types.php:11
+msgid "All Stories"
+msgstr "Tüm Hikâyeler"
+
+#: inc/classes/Custom_Post_Types.php:225
+msgid "All Translators"
+msgstr "Tüm Çevirmenler"
+
+#: inc/classes/Custom_Post_Types.php:64
+msgid "Author"
+msgstr "Yazar"
+
+#: inc/classes/Custom_Post_Types.php:65
+msgid "author"
+msgstr ""
+
+#: inc/classes/Custom_Post_Types.php:66 inc/classes/Custom_Post_Types.php:79
+msgid "Authors"
+msgstr "Yazarlar"
+
+#: inc/classes/Custom_Post_Types.php:14 inc/classes/Custom_Post_Types.php:70
+#: inc/classes/Custom_Post_Types.php:149 inc/classes/Custom_Post_Types.php:228
+#: inc/classes/Custom_Post_Types.php:307
+msgid "Edit"
+msgstr "Düzenle"
+
+#: inc/block-patterns.php:17
+msgid "Featured"
+msgstr ""
+
+#: inc/block-patterns.php:18
+msgid "Footers"
+msgstr ""
+
+#: inc/block-patterns.php:19
+msgid "Headers"
+msgstr ""
+
+#. Author URI of the theme
+msgid "https://wordpress.org/"
+msgstr ""
+
+#. URI of the theme
+msgid "https://wordpress.org/themes/storysel/"
+msgstr ""
+
+#: inc/classes/Custom_Post_Types.php:143
+msgid "Narrator"
+msgstr "Seslendirmen"
+
+#: inc/classes/Custom_Post_Types.php:144
+msgid "narrator"
+msgstr ""
+
+#: inc/classes/Custom_Post_Types.php:145 inc/classes/Custom_Post_Types.php:158
+#: inc/classes/Custom_Post_Types.php:237 inc/classes/Custom_Post_Types.php:316
+msgid "Narrators"
+msgstr "Seslendirmenler"
+
+#: inc/classes/Custom_Post_Types.php:18 inc/classes/Custom_Post_Types.php:74
+#: inc/classes/Custom_Post_Types.php:153 inc/classes/Custom_Post_Types.php:232
+#: inc/classes/Custom_Post_Types.php:311
+msgid "Not found"
+msgstr "Bulunamadı"
+
+#: inc/classes/Custom_Post_Types.php:19 inc/classes/Custom_Post_Types.php:75
+#: inc/classes/Custom_Post_Types.php:154 inc/classes/Custom_Post_Types.php:233
+#: inc/classes/Custom_Post_Types.php:312
+msgid "Not found on trash"
+msgstr "Çöpte bulunamadı"
+
+#: inc/block-patterns.php:21
+msgid "Pages"
+msgstr ""
+
+#: inc/classes/Custom_Post_Types.php:301
+msgid "Publisher"
+msgstr "Yayıncı"
+
+#: inc/classes/Custom_Post_Types.php:302
+msgid "publisher"
+msgstr ""
+
+#: inc/classes/Custom_Post_Types.php:303
+msgid "Publishers"
+msgstr "Yayıncılar"
+
+#: inc/block-patterns.php:20
+msgid "Query"
+msgstr ""
+
+#: inc/classes/Custom_Post_Types.php:73
+msgid "Search in authors"
+msgstr "Yazarlarda ara"
+
+#: inc/classes/Custom_Post_Types.php:152
+msgid "Search in narrators"
+msgstr "Seslendirmenlerde ara"
+
+#: inc/classes/Custom_Post_Types.php:310
+msgid "Search in publishers"
+msgstr "Yayıncılarda ara"
+
+#: inc/classes/Custom_Post_Types.php:17
+msgid "Search in stories"
+msgstr "Hikâyelerde ara"
+
+#: inc/classes/Custom_Post_Types.php:231
+msgid "Search in translators"
+msgstr "Çevirmenlerde ara"
+
+#: inc/classes/Custom_Post_Types.php:10 inc/classes/Custom_Post_Types.php:23
+msgid "Stories"
+msgstr "Hikâyeler"
+
+#: inc/classes/Custom_Post_Types.php:8
+msgid "Story"
+msgstr "Hikâye"
+
+#: inc/classes/Custom_Post_Types.php:9
+msgid "story"
+msgstr ""
+
+#. Name of the theme
+#. Author of the theme
+msgid "Storysel"
+msgstr ""
+
+#. Description of the theme
+msgid "The e-story platform brings authors and narrators with readers..."
+msgstr "Yazarlar ve seslendirmeleri, okurlarla buluşturan platform..."
+
+#: inc/classes/Custom_Post_Types.php:222
+msgid "Translator"
+msgstr "v"
+
+#: inc/classes/Custom_Post_Types.php:223
+msgid "translator"
+msgstr ""
+
+#: inc/classes/Custom_Post_Types.php:224
+msgid "Translators"
+msgstr "Çevirmenler"
+
+#: inc/classes/Custom_Post_Types.php:72
+msgid "View Author"
+msgstr "Yazarı Görüntüle"
+
+#: inc/classes/Custom_Post_Types.php:151
+msgid "View Narrator"
+msgstr "Seslendirmeni Görüntüle"
+
+#: inc/classes/Custom_Post_Types.php:309
+msgid "View Publisher"
+msgstr "Yayıncıyı Gör"
+
+#: inc/classes/Custom_Post_Types.php:16
+msgid "View Story"
+msgstr "Hikâyeyi Görüntüle"
+
+#: inc/classes/Custom_Post_Types.php:230
+msgid "View Translator"
+msgstr "Çevirmeni Gör"
